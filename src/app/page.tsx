@@ -144,7 +144,7 @@ export default function LandingPage() {
   <div id="reviews" data-section="reviews">
       <TestimonialCardFifteen
       useInvertedBackground={true}
-      testimonial="\"Choosing American Pediatric Dental Group was the best decision for my kids. The staff is incredibly kind, the environment is welcoming, and my children actually look forward to their appointments! Highly recommend for anyone in Pembroke Pines.\""
+      testimonial="Choosing American Pediatric Dental Group was the best decision for my kids. The staff is incredibly kind, the environment is welcoming, and my children actually look forward to their appointments! Highly recommend for anyone in Pembroke Pines."
       rating={5}
       author="Sarah M., Happy Parent"
       avatars={[
