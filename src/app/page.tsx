@@ -253,6 +253,7 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
+      names={[]}
       title="Ready to Schedule Your Child's Visit?"
       description="Give your child the gift of a healthy, happy smile. Our compassionate team is eager to welcome your family."
       buttons={[
